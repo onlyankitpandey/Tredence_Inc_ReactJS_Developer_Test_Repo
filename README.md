@@ -1,6 +1,6 @@
 # HR Workflow Designer
 
-Built this workflow designer app for HR teams to visually create and test workflows like onboarding, leave approvals, and document verification. It's a React app using Next.js and React Flow - pretty straightforward once you get the hang of it.
+Built this workflow designer app for HR teams to visually create and test workflows like onboarding, leave approvals, and document verification. It's a React app using Next.js and React Flow.
 
 ---
 
@@ -9,28 +9,11 @@ Built this workflow designer app for HR teams to visually create and test workfl
 ### What I'm Using
 
 - **Next.js 16** with App Router - Been using this for a while, really like the file-based routing
-- **React 19** - Latest version, why not
-- **TypeScript** - Can't live without it now, catches so many bugs
-- **React Flow** - This one's specifically for node-based graphs, perfect for workflows
-- **Tailwind CSS** - Makes styling way faster than writing custom CSS
-- **Axios** - For API calls, though right now it's mostly mocked
-- **MSW** - Added it but haven't fully set it up yet, the mocks are just simple functions for now
-
-### Why I Chose These
-
-**Next.js 16**: The App Router is just cleaner than the old pages directory. Server components are nice too, though I'm not using them much in this project. The built-in optimizations are a bonus - less config work.
-
-**React 19**: Just wanted to use the latest version. The concurrent features are nice but honestly, for this project, React 18 would've worked fine too.
-
-**TypeScript**: This is non-negotiable for me. The amount of time it saves catching errors before runtime is worth it. Plus VS Code autocomplete is way better with types.
-
-**React Flow**: Tried building a node editor from scratch once - never again. React Flow handles all the drag/drop, zooming, panning, edge connections. It's a bit heavy but worth it for what it does.
-
-**Tailwind**: I know some people hate utility classes, but I can build UIs so much faster with it. The consistency is nice too - no more wondering "did I use padding-4 or padding-5 here?"
-
-**Axios**: Fetch API is fine, but Axios interceptors are super useful for adding auth headers or handling errors globally. Plus the TypeScript support is solid.
-
----
+- **React 19** 
+- **TypeScript** 
+- **React Flow**
+- **Tailwind CSS**
+- **Axios**
 
 ## 2. Project Structure
 
@@ -152,7 +135,7 @@ I'm using React Flow's built-in state hooks (`useNodesState`, `useEdgesState`) f
 
 1. **Navigate to the project folder**
    ```bash
-   cd trdence-inc-test
+   cd Tredence_Inc_ReactJS_Developer_Test_Repo
    ```
 
 2. **Install dependencies**
